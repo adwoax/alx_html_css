@@ -1,0 +1,137 @@
+/* --- Foundations --- */
+:root {
+    --primary-red: #ff6565;
+    --white: #ffffff;
+    --font-main: 'Source Sans Pro', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--white);
+    background-color: #071629; /* Dark background base */
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Hero & Header --- */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    background: linear-gradient(rgba(7, 22, 41, 0.4), rgba(7, 22, 41, 0.4)), 
+                url('images/headphones_hero_1.jpg'); /* Background image from your files */
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    width: 100%;
+    padding: 30px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 30px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-transform: lowercase;
+}
+
+/* --- Hero Content --- */
+.hero-content {
+    margin-top: auto;
+    margin-bottom: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.hero-subtitle {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.cta-button {
+    background-color: var(--primary-red);
+    color: var(--white);
+    border: none;
+    padding: 15px 35px;
+    border-radius: 25px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-bottom: 60px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.hero-description {
+    max-width: 700px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* --- Mobile Specific (as per your screenshots) --- */
+.mobile-menu-icon {
+    display: none; /* Hidden on desktop */
+    flex-direction: column;
+    gap: 5px;
+}
+
+.mobile-menu-icon span {
+    width: 25px;
+    height: 3px;
+    background: var(--white);
+}
+
+@media (max-width: 480px) {
+    .nav-links {
+        display: none; /* Hide standard nav for mobile screenshot */
+    }
+
+    .mobile-menu-icon {
+        display: flex; /* Show burger menu */
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .hero-description {
+        font-size: 0.8rem;
+    }
+}
