@@ -1,0 +1,298 @@
+@font-face {
+  font-family: 'holberton_school-icon';
+  src:  url('fonts/holberton_school-icon.eot?sq4eq4');
+  src:  url('fonts/holberton_school-icon.eot?sq4eq4#iefix') format('embedded-opentype'),
+    url('fonts/holberton_school-icon.ttf?sq4eq4') format('truetype'),
+    url('fonts/holberton_school-icon.woff?sq4eq4') format('woff'),
+    url('fonts/holberton_school-icon.svg?sq4eq4#holberton_school-icon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="holberton_school-icon-"], [class*=" holberton_school-icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'holberton_school-icon' !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.holberton_school-icon-arrow_1:before {
+  content: "\e900";
+}
+.holberton_school-icon-arrow_2:before {
+  content: "\e901";
+}
+.holberton_school-icon-arrow_3:before {
+  content: "\e902";
+}
+.holberton_school-icon-arrow_4:before {
+  content: "\e903";
+}
+.holberton_school-icon-arrow_5:before {
+  content: "\e904";
+}
+.holberton_school-icon-check:before {
+  content: "\e905";
+}
+.holberton_school-icon-ic_bag:before {
+  content: "\e906";
+}
+.holberton_school-icon-ic_cart:before {
+  content: "\e907";
+}
+.holberton_school-icon-ic_facebook:before {
+  content: "\e908";
+}
+.holberton_school-icon-ic_hearing:before {
+  content: "\e909";
+}
+.holberton_school-icon-ic_instagram:before {
+  content: "\e90a";
+}
+.holberton_school-icon-ic_laptop:before {
+  content: "\e90b";
+}
+.holberton_school-icon-ic_money:before {
+  content: "\e90c";
+}
+.holberton_school-icon-ic_music:before {
+  content: "\e90d";
+}
+.holberton_school-icon-ic_sound:before {
+  content: "\e90e";
+}
+.holberton_school-icon-ic_twitter:before {
+  content: "\e90f";
+}
+.holberton_school-icon-ic_video:before {
+  content: "\e910";
+}
+.holberton_school-icon-menu:before {
+  content: "\e911";
+}
+.holberton_school-icon-search_1:before {
+  content: "\e912";
+}
+.holberton_school-icon-search_2:before {
+  content: "\e913";
+}
+.holberton_school-icon-star:before {
+  content: "\e914";
+}
+
+/* --- Foundations --- */
+:root {
+    --primary-red: #ff6565;
+    --white: #ffffff;
+    --font-main: 'Source Sans Pro', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--white);
+    background-color: #071629; /* Dark background base */
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Hero & Header --- */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    background: linear-gradient(rgba(7, 22, 41, 0.4), rgba(7, 22, 41, 0.4)), 
+                url('images/headphones_hero_1.jpg'); /* Background image from your files */
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    width: 100%;
+    padding: 30px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 30px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-transform: lowercase;
+}
+
+/* --- Hero Content --- */
+.hero-content {
+    margin-top: auto;
+    margin-bottom: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.hero-subtitle {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.cta-button {
+    background-color: var(--primary-red);
+    color: var(--white);
+    border: none;
+    padding: 15px 35px;
+    border-radius: 25px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-bottom: 60px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.hero-description {
+    max-width: 700px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* --- Mobile Specific (as per your screenshots) --- */
+.mobile-menu-icon {
+    display: none; /* Hidden on desktop */
+    flex-direction: column;
+    gap: 5px;
+}
+
+.mobile-menu-icon span {
+    width: 25px;
+    height: 3px;
+    background: var(--white);
+}
+
+@media (max-width: 480px) {
+    .nav-links {
+        display: none; /* Hide standard nav for mobile screenshot */
+    }
+
+    .mobile-menu-icon {
+        display: flex; /* Show burger menu */
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .hero-description {
+        font-size: 0.8rem;
+    }
+}
+/* Section Styles */
+.what-we-do {
+    background: var(--white);
+    padding: 100px 0;
+}
+
+.section-inner {
+    text-align: center;
+}
+
+.section-header h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #071629;
+    margin-bottom: 40px;
+}
+
+.section-header p {
+    color: #071629;
+    line-height: 26px;
+    max-width: 850px;
+    margin: 0 auto 80px;
+}
+
+/* Reusable Grid */
+.services-grid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Generic Card Component */
+.service-card {
+    flex: 1;
+    min-width: 200px;
+    padding: 10px;
+}
+
+.icon-red {
+    color: var(--primary-red);
+    font-size: 80px; /* Big icons as per screenshot */
+    display: block;
+    margin-bottom: 25px;
+}
+
+.service-card h3 {
+    color: #071629;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #071629;
+    font-size: 14px;
+}
+
+/* Tablet & Mobile Responsiveness */
+@media (max-width: 768px) {
+    .service-card {
+        flex: 1 1 40%; /* 2 columns on tablet */
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .service-card {
+        flex: 1 1 100%; /* 1 column on mobile */
+    }
+}
